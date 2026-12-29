@@ -1,3 +1,11 @@
+# Macro Diary
+
+Macro Diary is a modified fork of [OpenNutriTracker v2.7.0](https://github.com/simonoppowa/OpenNutriTracker/releases/tag/v2.7.0) by Simon Oppowa and contributors. It retains the [GPLv3 license](LICENSE) and upstream credits. The changes on 2026-12-28 give the app and its widget distinct names, identifiers and signing settings.
+
+For iOS development, open `ios/Runner.xcworkspace` and select the same Apple team for Runner and CalorieWidget. The `develop` scheme uses `com.justinemig.macrodiary.develop` and shares `group.com.justinemig.macrodiary.develop` with its widget. Run `fvm flutter run --flavor develop -d <device-id>` from the project root.
+
+## Upstream project
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/icon/ont_banner_top_light.png">

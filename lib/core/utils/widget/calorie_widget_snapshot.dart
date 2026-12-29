@@ -91,9 +91,9 @@ class CalorieWidgetSnapshot {
   /// are the stored unit. The in-app kilojoule display preference is not
   /// applied here.
 
-  static const appGroupId = 'group.com.opennutritracker.ont.opennutritracker';
+  static const appGroupId = 'group.com.justinemig.macrodiary';
   static const developAppGroupId =
-      'group.com.opennutritracker.ont.opennutritracker.develop';
+      'group.com.justinemig.macrodiary.develop';
   static const iosWidgetKind = 'CalorieProgressWidget';
   /// The Android `AppWidgetProvider`, as its fully qualified source class
   /// name. The plugin's `androidName` would resolve against the running

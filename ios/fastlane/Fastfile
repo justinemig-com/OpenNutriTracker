@@ -81,24 +81,24 @@ platform :ios do
     update_code_signing_settings(
       use_automatic_signing: false,
       path: 'Runner.xcodeproj',
-      team_id: '79AJPC6DP3',
-      bundle_identifier: 'com.opennutritracker.ont.opennutritracker',
+      team_id: ENV.fetch('APPLE_TEAM_ID'),
+      bundle_identifier: 'com.justinemig.macrodiary',
       targets: ['Runner'],
       build_configurations: ['Release-full', 'Profile-full'],
       code_sign_identity: 'Apple Distribution',
-      profile_name: 'match AppStore com.opennutritracker.ont.opennutritracker'
+      profile_name: 'match AppStore com.justinemig.macrodiary'
     )
     # The widget extension is embedded in Runner but signed on its own, so
     # it needs its own App Store profile from match.
     update_code_signing_settings(
       use_automatic_signing: false,
       path: 'Runner.xcodeproj',
-      team_id: '79AJPC6DP3',
-      bundle_identifier: 'com.opennutritracker.ont.opennutritracker.widget',
+      team_id: ENV.fetch('APPLE_TEAM_ID'),
+      bundle_identifier: 'com.justinemig.macrodiary.widget',
       targets: ['CalorieWidget'],
       build_configurations: ['Release-full', 'Profile-full'],
       code_sign_identity: 'Apple Distribution',
-      profile_name: 'match AppStore com.opennutritracker.ont.opennutritracker.widget'
+      profile_name: 'match AppStore com.justinemig.macrodiary.widget'
     )
   end
 

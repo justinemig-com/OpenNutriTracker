@@ -31,7 +31,7 @@ void main() {
     lastUpdateArgs = {};
     PackageInfo.setMockInitialValues(
       appName: 'OpenNutriTracker',
-      packageName: 'com.opennutritracker.ont.opennutritracker',
+      packageName: 'com.justinemig.macrodiary',
       version: '2.4.0',
       buildNumber: '66',
       buildSignature: '',
@@ -247,18 +247,18 @@ void main() {
     test('the App Store bundle id gets the production group', () {
       expect(
         CalorieWidgetSnapshot.appGroupIdFor(
-          'com.opennutritracker.ont.opennutritracker',
+          'com.justinemig.macrodiary',
         ),
-        'group.com.opennutritracker.ont.opennutritracker',
+        'group.com.justinemig.macrodiary',
       );
     });
 
     test('the develop bundle id gets a group of its own', () {
       expect(
         CalorieWidgetSnapshot.appGroupIdFor(
-          'com.opennutritracker.ont.opennutritracker.develop',
+          'com.justinemig.macrodiary.develop',
         ),
-        'group.com.opennutritracker.ont.opennutritracker.develop',
+        'group.com.justinemig.macrodiary.develop',
       );
     });
 
@@ -267,7 +267,7 @@ void main() {
       // its wipe must stay in the develop group.
       final store = HomeWidgetCalorieStore(
         bundleId: () async =>
-            'com.opennutritracker.ont.opennutritracker.develop',
+            'com.justinemig.macrodiary.develop',
       );
 
       await store.write(snapshot, german);
